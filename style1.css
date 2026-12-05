@@ -599,3 +599,24 @@ footer {
     max-width: 160px !important;
   }
 }
+
+.news-text.news-with-photo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 45%);
+  gap: 1rem;
+  align-items: start;
+  min-width: 0;
+}
+
+.news-with-photo .news-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+  .news-text.news-with-photo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

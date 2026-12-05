@@ -620,3 +620,25 @@ footer {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.news-text.news-with-photo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) min(32%, 280px);
+  gap: 16px;
+  align-items: start;
+  min-width: 0;
+}
+
+.news-with-photo .news-photo {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+  .news-text.news-with-photo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

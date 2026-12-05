@@ -235,25 +235,29 @@ ol {
 }
 
 /* =========================
-   Home page layout
+   Campus background
    ========================= */
 
-.home-page {
+:is(.home-page, .campus-background) {
   --muted: #526176;
   --link: #1d4ed8;
   isolation: isolate;
 }
 
-.home-page::before {
+:is(.home-page, .campus-background)::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: -1;
   pointer-events: none;
   background:
-    linear-gradient(to bottom, rgb(255 255 255 / 90%), rgb(255 255 255 / 85%)),
+    linear-gradient(to bottom, rgb(255 255 255 / 93%), rgb(255 255 255 / 88%)),
     url("ZJU.webp") center / cover no-repeat;
 }
+
+/* =========================
+   Home page layout
+   ========================= */
 
 .home-news {
   display: flow-root;

@@ -230,10 +230,6 @@ ol {
   display: flow-root;
 }
 
-.home-news .news-featured .news-with-photo {
-  width: 100%;
-}
-
 .news-section h2,
 .info-card h2 {
   margin-top: 0;
@@ -615,11 +611,12 @@ footer {
 }
 
 .news-text.news-with-photo {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) min(40%, 240px);
+  display: inline-grid;
+  grid-template-columns: minmax(0, 1fr) min(45%, 240px);
   gap: 16px;
   align-items: start;
   min-width: 0;
+  vertical-align: top;
 }
 
 .news-with-photo .news-photo {

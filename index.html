@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jian Tang Lab</title>
-  <link rel="stylesheet" href="style1.css?v=20261205-news-align">
+  <link rel="stylesheet" href="style1.css?v=20261205-news-thumbnails">
 </head>
 
 <body>
@@ -129,22 +129,18 @@
 <li>
   <span class="news-date">Aug 2026</span>
   <div class="news-text">
+    <a class="news-thumbnail" href="Quantum_corral.jpg" aria-label="Enlarge the electrostatic quantum nanocorral schematic">
+      <img src="Quantum_corral.jpg" alt="Schematic of the electrostatic quantum nanocorral" width="1042" height="807">
+    </a>
     Our collaborative paper, 
     <em>Electrostatic quantum nanocorral for composite charged excitons</em>, 
     has been published in <em>Nature Nanotechnology</em> 
     (<a class="pub-title" href="https://www.nature.com/articles/s41565-026-02222-0" target="_blank" rel="noopener">Link</a>).
     <br>
-    <div class="dir1-wrap">
-      <img 
-        src="Quantum_corral.jpg" 
-        alt="Schematic of the electrostatic quantum nanocorral" 
-        class="dir1-float-img natmater-news-img"
-      >
-      This work demonstrates that nanopores in monolayer 
-      TaIrTe<sub>4</sub> can enable the quantum confinement of composite charged 
-      excitons in monolayer WSe<sub>2</sub>. Congratulations!
-      Also see <em>News and Views</em> (<a class="pub-title" href="https://www.nature.com/articles/s41565-026-02240-y" target="_blank" rel="noopener">Link</a>).
-    </div>
+    This work demonstrates that nanopores in monolayer
+    TaIrTe<sub>4</sub> can enable the quantum confinement of composite charged
+    excitons in monolayer WSe<sub>2</sub>. Congratulations!
+    Also see <em>News and Views</em> (<a class="pub-title" href="https://www.nature.com/articles/s41565-026-02240-y" target="_blank" rel="noopener">Link</a>).
   </div>
 </li>
       
@@ -163,6 +159,9 @@
   <span class="news-date">May 2026</span>
 
   <div class="news-text">
+    <a class="news-thumbnail" href="AHE_NatMater_2026.jpeg" aria-label="Enlarge the in-plane anomalous Hall effect figure">
+      <img src="AHE_NatMater_2026.jpeg" alt="Device schematic and in-plane anomalous Hall effect measurements" width="2693" height="1615">
+    </a>
     Our collaborative paper, 
     <em>In-plane anomalous Hall effect in a low-dimensional system</em>, 
     has been published in <em>Nature Materials</em> 
@@ -170,13 +169,7 @@
 
     <br>
 
-    <div class="dir1-wrap">
-    <img src="AHE_NatMater_2026.jpeg" 
-     alt="Direction 1 schematic" 
-     class="dir1-float-img natmater-news-img">
-
-      This work demonstrates a gate-tunable, magnetization-driven in-plane anomalous Hall effect in a heterostructure composed of TaIrTe<sub>4</sub> and layered ferromagnetic insulator Cr<sub>2</sub>Ge<sub>2</sub>Te<sub>6</sub>. Congrats!
-    </div>
+    This work demonstrates a gate-tunable, magnetization-driven in-plane anomalous Hall effect in a heterostructure composed of TaIrTe<sub>4</sub> and layered ferromagnetic insulator Cr<sub>2</sub>Ge<sub>2</sub>Te<sub>6</sub>. Congrats!
   </div>
 </li>
 
@@ -187,6 +180,9 @@
   <span class="news-date">May 2026</span>
 
   <div class="news-text">
+    <a class="news-thumbnail" href="PRX_05_2026.jpg" aria-label="Enlarge the interaction-driven topological transitions figure">
+      <img src="PRX_05_2026.jpg" alt="Figure showing interaction-driven topological phases in monolayer TaIrTe4" width="2475" height="747">
+    </a>
     Our collaborative work, 
     <em>Interaction-driven topological transitions in monolayer TaIrTe<sub>4</sub></em>, 
     has been accepted by <em>Phys. Rev. X</em> 
@@ -194,10 +190,7 @@
 
     <br>
     
-    <div class="dir1-wrap">
-      <img src="PRX_05_2026.jpg" alt="PRX article figure" class="dir1-float-img prx-news-img">
-      This work reveals correlation-driven topological phenomena, including QSH insulator, trivial insulator, higher-order topological insulator, and metal phases. Congratulations!
-    </div>
+    This work reveals correlation-driven topological phenomena, including QSH insulator, trivial insulator, higher-order topological insulator, and metal phases. Congratulations!
   </div>
 </li>
 
@@ -206,6 +199,9 @@
   <span class="news-date">May 2026</span>
 
   <div class="news-text">
+    <a class="news-thumbnail" href="Nat_nano_05_2026.jpg" aria-label="Enlarge the figure from A nonlinear route to altermagnetism">
+      <img src="Nat_nano_05_2026.jpg" alt="Illustration from A nonlinear route to altermagnetism" width="2370" height="1657">
+    </a>
     Our News & Views article, 
     <em>A nonlinear route to altermagnetism</em>, 
     has been published in <em>Nature Nanotechnology</em> 
@@ -213,11 +209,7 @@
 
     <br>
 
-    <div class="dir1-wrap">
-    <img src="Nat_nano_05_2026.jpg" alt="Direction 1 schematic" class="dir1-float-img">
-
-      The article highlights nonlinear electrical responses as a route to revealing quantum geometry and signatures of altermagnetism in ruthenium dioxide thin films. Cheers!
-    </div>
+    The article highlights nonlinear electrical responses as a route to revealing quantum geometry and signatures of altermagnetism in ruthenium dioxide thin films. Cheers!
   </div>
 </li>
           
@@ -233,5 +225,36 @@
   </div>
 
 </div>
+
+<dialog class="news-image-dialog" aria-label="News image preview">
+  <div class="news-image-actions">
+    <a class="news-image-original" target="_blank" rel="noopener noreferrer">Open original</a>
+    <form method="dialog">
+      <button type="submit" autofocus>Close</button>
+    </form>
+  </div>
+</dialog>
+
+<script>
+  const newsImageDialog = document.querySelector('.news-image-dialog');
+
+  if (typeof newsImageDialog.showModal === 'function') {
+    const previewImage = new Image();
+    const originalLink = newsImageDialog.querySelector('.news-image-original');
+    newsImageDialog.append(previewImage);
+
+    document.querySelectorAll('.news-thumbnail').forEach(thumbnail => {
+      thumbnail.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+
+        event.preventDefault();
+        previewImage.src = thumbnail.href;
+        previewImage.alt = thumbnail.querySelector('img').alt;
+        originalLink.href = thumbnail.href;
+        newsImageDialog.showModal();
+      });
+    });
+  }
+</script>
 </body>
 </html>

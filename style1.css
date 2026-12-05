@@ -214,12 +214,24 @@ ol {
    Home page layout
    ========================= */
 
-.home-grid {
-  display: grid;
-  grid-template-columns: 1.6fr 1.4fr;
-  gap: 32px;
-  align-items: start;
+.home-news {
+  display: flow-root;
   margin-top: 28px;
+}
+
+.home-news > .sidebar {
+  float: right;
+  width: calc((100% - 32px) * 7 / 15);
+  margin: 0 0 20px 32px;
+}
+
+/* News rows beside the card are narrower. Rows below it use the full width. */
+.home-news .news-list > li {
+  display: flow-root;
+}
+
+.home-news .news-featured .news-with-photo {
+  width: 100%;
 }
 
 .news-section h2,
@@ -317,8 +329,10 @@ footer {
    ========================= */
 
 @media (max-width: 900px) {
-  .home-grid {
-    grid-template-columns: 1fr;
+  .home-news > .sidebar {
+    float: none;
+    width: 100%;
+    margin: 0 0 28px;
   }
 
   .news-date,
@@ -602,28 +616,7 @@ footer {
 
 .news-text.news-with-photo {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 45%);
-  gap: 1rem;
-  align-items: start;
-  min-width: 0;
-}
-
-.news-with-photo .news-photo {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 10px;
-}
-
-@media (max-width: 600px) {
-  .news-text.news-with-photo {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-
-.news-text.news-with-photo {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) min(32%, 280px);
+  grid-template-columns: minmax(0, 1fr) min(40%, 240px);
   gap: 16px;
   align-items: start;
   min-width: 0;
@@ -632,7 +625,7 @@ footer {
 .news-with-photo .news-photo {
   display: block;
   width: 100%;
-  max-width: 280px;
+  max-width: 240px;
   height: auto;
   border-radius: 10px;
 }

@@ -238,6 +238,23 @@ ol {
    Home page layout
    ========================= */
 
+.home-page {
+  --muted: #526176;
+  --link: #1d4ed8;
+  isolation: isolate;
+}
+
+.home-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(rgb(255 255 255 / 93%), rgb(255 255 255 / 90%) 48%, rgb(255 255 255 / 95%)),
+    url("ZJU.webp") center / cover no-repeat;
+}
+
 .home-news {
   display: flow-root;
   margin-top: 28px;
@@ -426,6 +443,10 @@ footer {
 }
 
 @media (max-width: 768px) {
+  .home-page::before {
+    background-image: linear-gradient(rgb(255 255 255 / 95%), rgb(255 255 255 / 92%), rgb(255 255 255 / 96%)), url("ZJU.webp");
+  }
+
   .hero {
     aspect-ratio: 16 / 9;
   }
